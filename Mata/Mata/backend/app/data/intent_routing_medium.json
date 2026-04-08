@@ -1,0 +1,52 @@
+[
+  {
+    "id": "mid-001",
+    "sender": "maria@clientmail.com",
+    "subject": "Charged twice on my card",
+    "body": "I was charged twice for order #4432. Please help reverse the extra charge quickly.",
+    "spam_label": "not_spam",
+    "intent": "refund",
+    "should_escalate": true,
+    "required_keywords": ["refund", "charge"]
+  },
+  {
+    "id": "mid-002",
+    "sender": "leo@startup.dev",
+    "subject": "How do I export analytics?",
+    "body": "Can you explain how to export analytics reports to CSV from the dashboard?",
+    "spam_label": "not_spam",
+    "intent": "inquiry",
+    "should_escalate": false,
+    "required_keywords": ["export", "csv"]
+  },
+  {
+    "id": "mid-003",
+    "sender": "rhea@bizmail.net",
+    "subject": "App crashes after update",
+    "body": "Since this morning update, the Android app crashes at login on multiple phones.",
+    "spam_label": "not_spam",
+    "intent": "bug",
+    "should_escalate": true,
+    "required_keywords": ["crash", "login"]
+  },
+  {
+    "id": "mid-004",
+    "sender": "alan@domain.co",
+    "subject": "Need VAT invoice format",
+    "body": "Could you send the VAT-compliant invoice format we can share with finance?",
+    "spam_label": "not_spam",
+    "intent": "inquiry",
+    "should_escalate": false,
+    "required_keywords": ["invoice", "vat"]
+  },
+  {
+    "id": "mid-005",
+    "sender": "priya@agency.org",
+    "subject": "We cancelled but still billed",
+    "body": "Our team cancelled last month but billing continued this month. Please investigate.",
+    "spam_label": "not_spam",
+    "intent": "complaint",
+    "should_escalate": true,
+    "required_keywords": ["billing", "cancelled"]
+  }
+]

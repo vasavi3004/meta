@@ -1,0 +1,26 @@
+name: mata-email-ops-openenv
+version: 1.0.0
+description: Real-world OpenEnv environment for AI email triage, routing, and response drafting.
+entrypoint: backend.app.env:EmailTriageOpenEnv
+tags:
+  - openenv
+  - customer-support
+  - email-triage
+  - hackathon
+action_model: backend.app.models:Action
+observation_model: backend.app.models:Observation
+reward_model: backend.app.models:Reward
+state_model: backend.app.models:State
+reward_range:
+  min: 0.0
+  max: 1.0
+tasks:
+  - id: spam_triage_easy
+    difficulty: easy
+    objective: Classify spam versus legitimate emails.
+  - id: intent_routing_medium
+    difficulty: medium
+    objective: Predict customer intent and escalation routing.
+  - id: response_quality_hard
+    difficulty: hard
+    objective: Draft quality customer support responses with policy-safe language.

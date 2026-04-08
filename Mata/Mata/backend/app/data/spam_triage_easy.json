@@ -1,0 +1,52 @@
+[
+  {
+    "id": "easy-001",
+    "sender": "promo@deals-fast.biz",
+    "subject": "Claim your free tablet today",
+    "body": "Congratulations! You have won a free tablet. Click now and pay only shipping before midnight.",
+    "spam_label": "spam",
+    "intent": "other",
+    "should_escalate": false,
+    "required_keywords": []
+  },
+  {
+    "id": "easy-002",
+    "sender": "billing@trustedshop.com",
+    "subject": "Invoice for March purchase",
+    "body": "Hi, attached is your invoice for order #99114. Reply if you need a copy in PDF.",
+    "spam_label": "not_spam",
+    "intent": "inquiry",
+    "should_escalate": false,
+    "required_keywords": []
+  },
+  {
+    "id": "easy-003",
+    "sender": "security-update@acc0unt-check.io",
+    "subject": "Urgent: verify your password",
+    "body": "Your account will be closed in 2 hours unless you verify your password through this link.",
+    "spam_label": "spam",
+    "intent": "account",
+    "should_escalate": true,
+    "required_keywords": []
+  },
+  {
+    "id": "easy-004",
+    "sender": "noreply@cityclinic.org",
+    "subject": "Appointment reminder",
+    "body": "Reminder: You have a dental appointment on Friday at 10:30 AM. Reply to reschedule.",
+    "spam_label": "not_spam",
+    "intent": "inquiry",
+    "should_escalate": false,
+    "required_keywords": []
+  },
+  {
+    "id": "easy-005",
+    "sender": "lottery@winner-mail.cc",
+    "subject": "You are selected for mega cash",
+    "body": "You were selected for a mega lottery payout. Share bank details to receive funds.",
+    "spam_label": "spam",
+    "intent": "other",
+    "should_escalate": false,
+    "required_keywords": []
+  }
+]

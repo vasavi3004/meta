@@ -1,0 +1,52 @@
+[
+  {
+    "id": "hard-001",
+    "sender": "nina@buyer.com",
+    "subject": "Refund not received",
+    "body": "I returned the item 11 days ago and still do not see the refund. What is the status?",
+    "spam_label": "not_spam",
+    "intent": "refund",
+    "should_escalate": true,
+    "required_keywords": ["refund", "timeline", "support"]
+  },
+  {
+    "id": "hard-002",
+    "sender": "ops@retail-team.io",
+    "subject": "Cannot access admin dashboard",
+    "body": "Our admin dashboard says permission denied for all managers after SSO change.",
+    "spam_label": "not_spam",
+    "intent": "account",
+    "should_escalate": true,
+    "required_keywords": ["access", "verify", "account"]
+  },
+  {
+    "id": "hard-003",
+    "sender": "customer@shopper.xyz",
+    "subject": "The product arrived damaged",
+    "body": "The lamp arrived with a broken base. I can share photos. Need replacement options.",
+    "spam_label": "not_spam",
+    "intent": "complaint",
+    "should_escalate": false,
+    "required_keywords": ["replacement", "apology", "order"]
+  },
+  {
+    "id": "hard-004",
+    "sender": "sam@consulting.ai",
+    "subject": "Need integration docs quickly",
+    "body": "Please send current API authentication docs and a quick-start for webhook retries.",
+    "spam_label": "not_spam",
+    "intent": "inquiry",
+    "should_escalate": false,
+    "required_keywords": ["documentation", "api", "webhook"]
+  },
+  {
+    "id": "hard-005",
+    "sender": "it-admin@educloud.org",
+    "subject": "Repeated outage this week",
+    "body": "We experienced outages on Monday and Thursday. This is impacting student exams.",
+    "spam_label": "not_spam",
+    "intent": "bug",
+    "should_escalate": true,
+    "required_keywords": ["incident", "engineering", "status"]
+  }
+]
